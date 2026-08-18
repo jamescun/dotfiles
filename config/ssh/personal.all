@@ -13,9 +13,6 @@ Host *
 	# remote server must be configured to accept these.
 	SendEnv TERM_PROGRAM TERM_VERSION COLORTERM
 
-	# use known_hosts from $DOTFILES, default to saving in $HOME/.ssh.
-	UserKnownHostsFile ${HOME}/.ssh/known_hosts ${DOTFILES}/data/ssh/personal.known_hosts
-
 
 Host github.com
 	IdentityFile ${HOME}/.ssh/github_ed25519

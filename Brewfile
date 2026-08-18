@@ -40,5 +40,5 @@ brew "wget"
 brew "xz"
 
 # fonts.
-brew "font-fira-code"
-brew "font-iosevka"
+cask "font-fira-code"
+cask "font-iosevka"
