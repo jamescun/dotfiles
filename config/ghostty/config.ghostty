@@ -1,5 +1,4 @@
 # configure font.
-#font-family = "Fira Code"
 font-family = "Iosevka Term Extended"
 font-size = 13
 
@@ -17,7 +16,6 @@ cursor-style = block
 
 # disable window title.
 title = " "
-macos-titlebar-proxy-icon = hidden
 
 # open new windows with current working directory.
 window-inherit-working-directory = true
@@ -28,7 +26,7 @@ split-inherit-working-directory = true
 shell-integration-features = ssh-env
 
 # configure quick terminal, 'command + ;'.
-keybind = global:cmd+;=toggle_quick_terminal
+keybind = global:super+;=toggle_quick_terminal
 quick-terminal-size = 20%,50%
 
 auto-update = check

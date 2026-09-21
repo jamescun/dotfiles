@@ -1,0 +1,3 @@
+# disable floating window icon.
+macos-titlebar-proxy-icon = hidden
+
