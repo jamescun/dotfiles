@@ -1,0 +1,21 @@
+# use smaller font, iosevka is double height for some reason.
+font-size = 10
+
+# use super c/v for copy/paste; prevent conflict with ctrl-c.
+#keybind = super+c=copy_to_clipboard:mixed
+#keybind = super+v=paste_from_clipboard
+
+# use super t/w for open/close tab.
+keybind = ctrl+t=new_tab
+keybind = ctrl+w=close_surface
+
+# use super 1-8 for tab switching.
+keybind = ctrl+1=goto_tab:1
+keybind = ctrl+2=goto_tab:2
+keybind = ctrl+3=goto_tab:3
+keybind = ctrl+4=goto_tab:4
+keybind = ctrl+5=goto_tab:5
+keybind = ctrl+6=goto_tab:6
+keybind = ctrl+7=goto_tab:7
+keybind = ctrl+8=goto_tab:8
+
