@@ -8,12 +8,38 @@
 
 [tag]
 	gpgSign = true
+	sort = version:refname
 
 [url "git@github.com:"]
 	insteadOf = "https://github.com/"
 
 [http]
 	cookiefile = "~/.gitcookies"
+
+[init]
+	defaultBranch = main
+
+[branch]
+	sort = -committerdate
+
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+	mnemonicPrefix = true
+	renames = true
+
+[push]
+	default = simple
+	autoSetupRemote = true
+	followTags = true
+
+[fetch]
+	prune = true
+	pruneTags = true
+	all = true
+
+[column]
+	auto = true
 
 # aliases within the git command.
 [alias]

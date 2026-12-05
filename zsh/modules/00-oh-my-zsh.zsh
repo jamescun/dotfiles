@@ -7,6 +7,6 @@ export ZSH_CUSTOM=$DOTFILES/zsh/ohmyzsh
 ZSH_THEME="jamescun"
 HYPHEN_INSENSITIVE="true"
 DISABLE_AUTO_UPDATE="true"
-plugins=(git macos nats task)
+plugins=(git)
 
 source $ZSH/oh-my-zsh.sh
