@@ -13,6 +13,9 @@ Host *
 	# remote server must be configured to accept these.
 	SendEnv TERM_PROGRAM TERM_VERSION COLORTERM
 
+	# prefer post-quantum key exchange algorithms.
+	KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512@openssh.com
+
 
 Host github.com
 	IdentityFile ${HOME}/.ssh/github_ed25519
